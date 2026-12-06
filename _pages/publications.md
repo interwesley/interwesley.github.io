@@ -77,6 +77,7 @@ papers:
     title: "Attention to Quantiles: Statistical Theory for Regularized SGD"
     authors: "Junyu Chen, Weining Wang, Ziyang Wei, Wei Biao Wu"
     status: "Submitted"
+    arxiv: "https://arxiv.org/abs/2612.02713v1"
   - type: manuscript
     title: "Uniform Confidence Bands for Continuous Treatment Effects with Nonparametric Caliper Weighting"
     authors: "Ziyang Wei, José R. Zubizarreta, Junwei Lu"
